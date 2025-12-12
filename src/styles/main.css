@@ -1,0 +1,203 @@
+:root {
+    --selected-color: #ffffff;
+    --grey-blue-900: hsl(217, 19%, 35%);
+    --grey-blue-700: hsl(214, 17%, 51%);
+    --grey-blue-500: hsl(212, 23%, 69%);
+    --grey-blue-300: hsl(210, 46%, 95%);
+
+    --font-family: "Manrope", sans-serif;
+    --content-width: 730px;
+    --container-offset: 24px;
+    --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+
+    --card-bg: #ffffff;
+    --card-px: clamp(32px, 5vw, 40px);
+
+    font-family: var(--font-family);
+    line-height: 1.5;
+    font-weight: 500;
+
+    color-scheme: light dark;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: var(--grey-blue-500);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+    color: var(--selected-color);
+    background-color: var(--grey-blue-900);
+}
+
+body {
+    margin: 0;
+    display: flex;
+    place-items: center;
+    justify-content: center;
+    min-width: 320px;
+    min-height: 100vh;
+
+    font-size: 13px;
+    background-color: var(--grey-blue-300);
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+}
+
+.container {
+    max-width: var(--container-width);
+    padding-inline: var(--container-offset);
+}
+
+.card {
+    border-radius: 10px;
+    background-color: var(--card-bg);
+}
+
+.card__header {
+    height: clamp(200px, 45vw, 300px);
+    border-radius: 10px 10px 0 0;
+    background-image: url(../images/drawers.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: 30%;
+}
+
+.card__body {
+    margin-block-end: 16px;
+    padding-block-start: 32px;
+    padding-inline: var(--card-px);
+    font-weight: 500;
+}
+
+.card__title {
+    margin-block-end: 16px;
+    font-size: clamp(16px, 4vw, 20px);
+    font-weight: 700;
+    color: var(--grey-blue-900);
+}
+
+.card__descr {
+    color: var(--grey-blue-700);
+}
+
+.card__footer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 72px;
+    padding-block: 16px;
+    padding-inline: var(--card-px);
+}
+
+.card__footer--active {
+    background-color: var(--grey-blue-900);
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.author__img {
+    display: block;
+    border-radius: 100%;
+}
+
+.author__name {
+    color: var(--grey-blue-900);
+    font-weight: 700;
+}
+
+.author__publish {
+    color: var(--grey-blue-500);
+}
+
+.share-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 100%;
+    color: var(--grey-blue-700);
+    background-color: var(--grey-blue-300);
+    transition: background-color .3s .1s, color .4s ease-in;
+
+    svg {
+        width: 16px;
+        height: 16px;
+        fill: currentColor;
+    }
+}
+
+.share-btn--active {
+    position: relative;
+    z-index: 10;
+    background-color: var(--grey-blue-700);
+    color: var(--grey-blue-300);
+    transition: background-color .3s .2s, color .4s ease-in;
+}
+
+/* tooltip share */
+.tooltip {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-inline: var(--card-px);
+    background-color: var(--grey-blue-900);
+    border-radius: 0 0 10px 10px;
+    transform: translateY(0);
+    transition: opacity .4s .25s, visibility .4s .25s, transform .7s;
+}
+
+.tooltip::after {
+    transition: border-color .6s;
+}
+
+.tooltip.hidden {
+    transform: translateY(32px);
+    transition: opacity .4s, visibility .4s, transform .5s;
+}
+
+.tooltip__title {
+    color: var(--grey-blue-500);
+    font-weight: 500;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.tooltip__links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.tooltip__link {
+    display: flex;
+    transition: scale .4s ease-out;
+}
+
+.tooltip__link:focus-visible {
+    outline: transparent;
+    scale: 1.5;
+}
+
+/* tooltip */
+
+.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
