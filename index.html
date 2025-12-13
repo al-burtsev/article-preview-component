@@ -6,8 +6,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/article-preview-component/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Article preview component | Frontend Mentor</title>
-  <script type="module" crossorigin src="/article-preview-component/assets/index-DMNg-vao.js"></script>
-  <link rel="stylesheet" crossorigin href="/article-preview-component/assets/index-DN2ujUFi.css">
+  <script type="module" crossorigin src="/article-preview-component/assets/index-Bn_4xB7s.js"></script>
+  <link rel="stylesheet" crossorigin href="/article-preview-component/assets/index-DM-nQ-XK.css">
 </head>
 
 <body>
@@ -35,6 +35,8 @@
   </svg>
   <main>
     <section class="preview">
+      <h1 class="sr-only">Shift the overall look and feel by adding these wonderful
+      touches to furniture in your home</h1>
       <div class="container">
         <article class="card">
           <div class="card__header"></div>
@@ -54,7 +56,7 @@
               </div>
             </div>
             <div class="tooltip-container">
-              <button class="share-btn" id="tooltip-anchor">
+              <button class="share-btn" id="tooltip-anchor" type="button" aria-label="Share in social">
                 <svg class="icon">
                   <use xlink:href="#icon-share"></use>
                 </svg>
@@ -64,13 +66,19 @@
                 <div class="tooltip__links">
                   <a class="tooltip__link" href="#!"><svg class="icon">
                       <use xlink:href="#icon-facebook"></use>
-                    </svg></a>
+                    </svg>
+                    <span class="sr-only">Share the article on Facebook</span>
+                  </a>
                   <a class="tooltip__link" href="#!"><svg class="icon">
                       <use xlink:href="#icon-twitter"></use>
-                    </svg></a>
+                    </svg>
+                    <span class="sr-only">Share the article on X</span>
+                  </a>
                   <a class="tooltip__link" href="#!"> <svg class="icon">
                       <use xlink:href="#icon-pinterest"></use>
-                    </svg></a>
+                    </svg>
+                    <span class="sr-only">Share the article on Pinterest</span>
+                  </a>
                 </div>
               </div>
             </div>
