@@ -62,10 +62,10 @@ const observerOptions = {
 }
 
 const observerCallback = (entries: IntersectionObserverEntry[]) => {
-    entries.forEach(({ isIntersecting, boundingClientRect, intersectionRect }) => {
-
+    entries.forEach(({ isIntersecting, boundingClientRect, intersectionRect, target }) => {
         if (!isIntersecting && tooltip instanceof HTMLElement) {
             tooltip.dataset.position = defineTooltipPosition(boundingClientRect, intersectionRect)
+            observer.unobserve(target)
         }
     })
 }
