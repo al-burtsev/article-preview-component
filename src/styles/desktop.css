@@ -1,21 +1,21 @@
-@media (width >=575px) {
+@media (width >=35.9375rem) {
     .card {
         display: grid;
-        grid-template-columns: 285px 1fr;
+        grid-template-columns: 17.8125rem 1fr;
     }
 
     .card__header {
         grid-row: span 2;
         height: auto;
-        border-radius: 10px 0 0 10px;
+        border-radius: 0.625rem 0 0 0.625rem;
     }
 
     .card__title {
-        margin-block-end: 12px;
+        margin-block-end: 0.75rem;
     }
 
     .card__footer {
-        padding-block: 0 32px;
+        padding-block: 0 2rem;
     }
 
     .tooltip-container {
@@ -27,66 +27,66 @@
         position: absolute;
         inset: initial;
         width: max-content;
-        max-width: 300px;
-        padding: 18px 36px;
+        max-width: 18.75rem;
+        padding: 1.125rem 2.25rem;
         text-align: center;
-        border-radius: 10px;
+        border-radius: 0.625rem;
     }
 
     .tooltip::after {
         content: '';
         position: absolute;
-        border: 12px solid transparent;
+        border: 0.75rem solid transparent;
     }
 
     .tooltip[data-position=top] {
-        bottom: calc(100% + 27px);
+        bottom: calc(100% + 1.6875rem);
         left: 50%;
         translate: -50% 0;
     }
 
     .tooltip[data-position=top]::after {
-        bottom: -23px;
+        bottom: -1.4375rem;
         left: 50%;
         translate: -50% 0;
         border-top-color: var(--grey-blue-900);
     }
 
     .tooltip[data-position=bottom] {
-        top: calc(100% + 27px);
+        top: calc(100% + 1.6875rem);
         left: 50%;
         translate: -50% 0;
     }
 
     .tooltip[data-position=bottom]::after {
-        top: -23px;
+        top: -1.4375rem;
         left: 50%;
         translate: -50% 0;
         border-bottom-color: var(--grey-blue-900);
     }
 
     .tooltip[data-position=right] {
-        left: calc(100% + 27px);
+        left: calc(100% + 1.6875rem);
         top: 50%;
         translate: 0 -50%;
-        max-width: 200px;
+        max-width: 12.5rem;
     }
 
     .tooltip[data-position=right]::after {
-        left: -23px;
+        left: -1.4375rem;
         top: 50%;
         translate: 0 -50%;
         border-right-color: var(--grey-blue-900);
     }
 
     .tooltip[data-position=left] {
-        right: calc(100% + 27px);
+        right: calc(100% + 1.6875rem);
         top: 50%;
         translate: 0 -50%;
     }
 
     .tooltip[data-position=left]::after {
-        right: -23px;
+        right: -1.4375rem;
         top: 50%;
         translate: 0 -50%;
         border-left-color: var(--grey-blue-900);
